@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: rgb(249, 249, 249);
+  --bg-li: rgba(236, 236, 236, 1);
+
+  --bt-video: rgba(255, 176, 80, 1);
+  --bt-call: rgba(255, 255, 255, 1);
+  --bt-adress: rgba(72, 148, 255, 1);
+
+  --txt-title: rgba(70, 70, 70, 1);
+  --txt-sub-color: rgba(163, 163, 163, 1);
+
+  --ff: "Montserrat", sans-serif;
+
+  --txt-bt: 500 .875rem/1.6 var(--ff);
+  --txt-sub: 400 .75rem/1.6 var(--ff);
+}
+
+body {
+  background-color: var(--bg-color);
+  padding-inline: 1rem;
+}
+
+h1 {
+  font: 700 1.375rem/1.6 var(--ff);
+  color: var(--txt-title);
+}
+
+h3 {
+  font: 700 .875rem/1.6 var(--ff);
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Utility */
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.pic {
+  border-radius: 100%;
+  width: 2rem;
+  height: 2rem;
+  margin-right: 1rem;
+}
+
+.gap-1 {
+  gap: 1rem;
+}
+
+.flex-end {
+  
+}

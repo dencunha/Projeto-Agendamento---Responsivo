@@ -1,0 +1,85 @@
+header {
+  padding: 2rem 0 1.375rem;
+  display: flex;
+  gap: 1rem;
+}
+
+header img {
+  border-radius: 100%;
+  width: 3.5625rem;
+}
+
+header p {
+  font: var(--txt-sub);
+  color: var(--txt-sub-color);
+}
+
+section .person-info {
+  padding-bottom: .75rem;
+  border-bottom: 1px solid  var(--txt-sub-color);
+}
+
+section h2 {
+  font: 700 1rem/1.6 var(--ff);
+  color: var(--txt-title);
+  margin: .5rem;
+}
+
+section li {
+  list-style: none;
+  border-radius: .5rem;
+  background-color: var(--bt-call);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+section li h3 {
+  color: var(--txt-title);
+  font: 700 .875rem/1.6 var(--ff);
+}
+
+section li span {
+  gap: .5rem;
+  font: var(--txt-sub);
+  color: var(--txt-sub-color);
+}
+
+section .mode {
+  margin-top: 1rem;
+  color: var(--txt-title);
+  font: 500 .75rem/1.6 var(--ff);
+}
+
+.button button {
+  border: none;
+  border-radius: .5rem;
+  margin-top: .5rem;
+}
+
+button.video {
+  background-color: var(--bt-video);
+  color: white;
+  font: var(--txt-bt);
+
+  padding: .8125rem 1rem;
+}
+
+button.voice {
+  background-color: transparent;
+  color: var(--txt-title);
+  font: var(--txt-bt);
+  border: 1px solid var(--bg-li);
+
+  padding: .8125rem 1rem;
+}
+
+button.adress {
+  background-color: var(--bt-adress);
+  color: white;
+  font: var(--txt-bt);
+
+  padding-block: .8125rem;
+  width: 100%;
+}
