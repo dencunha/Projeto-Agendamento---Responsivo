@@ -1,0 +1,35 @@
+section.menu {
+  background-color: var(--bt-call);
+  color: var(--txt-title);
+  font: var(--txt-sub);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: .5rem .875rem;
+
+  border-radius: .75rem .75rem 0 0;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.menu a img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.menu a:hover svg path {
+  fill: var(--bt-adress); 
+}
+
+.menu a:hover p {
+  color: var(--bt-adress);
+} 
+
+.menu a {
+  display: flex;
+  align-items: center;
+}

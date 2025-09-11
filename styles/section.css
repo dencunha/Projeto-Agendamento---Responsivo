@@ -1,22 +1,3 @@
-/* Header */
-header {
-  padding: 2rem 0 1.375rem;
-  display: flex;
-  gap: 1rem;
-}
-
-header img {
-  border-radius: 100%;
-  width: 3.5625rem;
-}
-
-header p {
-  font: var(--txt-sub);
-  color: var(--txt-sub-color);
-}
-
-/* Session card person info */
-
 section .person-info {
   padding-bottom: .75rem;
   border-bottom: 1px solid var(--txt-sub-color);
@@ -93,41 +74,4 @@ button.adress {
 
   padding-block: .8125rem;
   width: 100%;
-}
-
-/* Menu */
-
-section.menu {
-  background-color: var(--bt-call);
-  color: var(--txt-title);
-  font: var(--txt-sub);
-
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-
-  border-radius: .75rem .75rem 0 0;
-
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-}
-
-.menu a img {
-  width: 1.5rem;
-  height: 1.5rem;
-}
-
-.menu a:hover svg path {
-  fill: var(--bt-adress); 
-}
-
-.menu a:hover p {
-  color: var(--bt-adress);
-} 
-
-.menu a {
-  display: flex;
-  align-items: center;
 }
