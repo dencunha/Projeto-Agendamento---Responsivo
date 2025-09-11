@@ -1,3 +1,4 @@
+/* Header */
 header {
   padding: 2rem 0 1.375rem;
   display: flex;
@@ -14,15 +15,17 @@ header p {
   color: var(--txt-sub-color);
 }
 
+/* Session card person info */
+
 section .person-info {
   padding-bottom: .75rem;
-  border-bottom: 1px solid  var(--txt-sub-color);
+  border-bottom: 1px solid var(--txt-sub-color);
 }
 
 section h2 {
   font: 700 1rem/1.6 var(--ff);
   color: var(--txt-title);
-  margin: .5rem;
+  margin-block: .5rem;
 }
 
 section li {
@@ -33,6 +36,9 @@ section li {
   display: flex;
   flex-direction: column;
   margin-bottom: 1.5rem;
+
+  width: 20.5rem;
+  /* height: 10rem; */
 }
 
 section li h3 {
@@ -47,23 +53,30 @@ section li span {
 }
 
 section .mode {
-  margin-top: 1rem;
+  margin-top: .5625rem;
   color: var(--txt-title);
   font: 500 .75rem/1.6 var(--ff);
+}
+
+/* Buttons */
+
+.button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
 }
 
 .button button {
   border: none;
   border-radius: .5rem;
   margin-top: .5rem;
+  padding: .8125rem 1rem;
 }
 
 button.video {
   background-color: var(--bt-video);
   color: white;
   font: var(--txt-bt);
-
-  padding: .8125rem 1rem;
 }
 
 button.voice {
@@ -71,8 +84,6 @@ button.voice {
   color: var(--txt-title);
   font: var(--txt-bt);
   border: 1px solid var(--bg-li);
-
-  padding: .8125rem 1rem;
 }
 
 button.adress {
@@ -82,4 +93,41 @@ button.adress {
 
   padding-block: .8125rem;
   width: 100%;
+}
+
+/* Menu */
+
+section.menu {
+  background-color: var(--bt-call);
+  color: var(--txt-title);
+  font: var(--txt-sub);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  border-radius: .75rem .75rem 0 0;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.menu a img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.menu a:hover svg path {
+  fill: var(--bt-adress); 
+}
+
+.menu a:hover p {
+  color: var(--bt-adress);
+} 
+
+.menu a {
+  display: flex;
+  align-items: center;
 }
